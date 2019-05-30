@@ -1,1 +1,1 @@
-Welcome to the quizdrupal wiki!
+Esta wiki contiene la documentación del proyecto QuizDrupal.
