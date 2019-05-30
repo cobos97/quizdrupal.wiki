@@ -1,1 +1,1 @@
-![Tabla de la planificación](https://github.com/cobos97/quizdrupal/blob/master/tabla.PNG)
+![Tabla de la planificación](https://github.com/cobos97/quizdrupal/blob/master/imagenes/tabla.PNG)
